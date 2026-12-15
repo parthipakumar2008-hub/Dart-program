@@ -6,3 +6,5 @@ void student({String ? Name,String ? Course}){
 void main(){
     student(Name:"parthi",Course: "CSE");
 }
+
+n
