@@ -7,4 +7,3 @@ void main(){
     student(Name:"parthi",Course: "CSE");
 }
 
-n
