@@ -8,3 +8,5 @@ void student(){
 void main(){
     student();
 }
+
+
