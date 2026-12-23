@@ -1,21 +1,28 @@
-class student{
-
-    @override
-    void name(){
-
-        print("Parthipakumar");
-    }
+class Animal {
+  void sound() {
+    print("Animal makes sound");
+  }
 }
 
-class staff extends student{
-
-    // @override
-    void name(){
-        print("hari");
-    }
+class Dog extends Animal {
+  // @override
+  void sound() {
+    print("Dog barks");
+  }
 }
 
-void main(){
-    staff s1 = staff();
-    s1.name();
+class Cat extends Animal {
+  // @override
+  void sound() {
+    print("Cat meows");
+  }
 }
+
+void main() {
+  Animal a1 = Dog();
+  Animal a2 = Cat();
+
+  a1.sound();
+  a2.sound();
+}
+
